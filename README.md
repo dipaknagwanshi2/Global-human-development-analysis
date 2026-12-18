@@ -1,4 +1,4 @@
-#**Global Human Development & Economic Analysis**
+#**Global Human Development & Economic Analysis** 
 
 Project Overview:
 An end-to-end data analytics project investigating the relationship between national income and human development across countries and regions.
