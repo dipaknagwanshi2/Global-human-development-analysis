@@ -65,7 +65,6 @@ A common-period ranking analysis (2000–2020) identified countries whose relati
 Examples include Equatorial Guinea and Kuwait, where income rankings exceeded HDI rankings, and Cuba and Tonga, where HDI rankings exceeded income rankings.
 
 ## Tableau Dashboard
-
 The interactive dashboard presents:
 - GDP per capita versus HDI
 - Global HDI trends
